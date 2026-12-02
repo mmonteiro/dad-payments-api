@@ -25,3 +25,13 @@ POST https://dad-payments-api.vercel.app/api/withdraws
   "value": 10
 }
 ```
+
+
+Example of a payment or withdrawal request body:
+```
+{
+  "type": "MBWAY",
+  "reference": "915785345",
+  "value": 10
+}
+```
